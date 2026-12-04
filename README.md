@@ -2,7 +2,7 @@
 
 **Black Friday brought 6× more payment attempts, yet payment success fell to 32%. About 70% of failed payments were form errors, not bank declines, and mobile users hit the card number error 3.5× more often than desktop users.**
 
-🔗 **Interactive Tableau Story:** [Checkout Flow Optimization Dashboard](https://public.tableau.com/app/profile/sylwia.vogel/viz/checkout-flow-optimization_twbx/CheckoutFlowOptimizationDashboard?publish=yes&showOnboarding=true)
+🔗 **Interactive Tableau Story:** [Checkout Flow Optimization Dashboard](https://public.tableau.com/app/profile/sylwia.vogel/viz/checkout-flow-optimization_twbx/CheckoutFlowOptimizationDashboard))
 
 ---
 
