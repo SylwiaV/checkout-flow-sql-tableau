@@ -1,4 +1,5 @@
 # Checkout Flow Optimization (SQL + Tableau)
+Contact: [LinkedIn](https://pl.linkedin.com/in/sylwiavogel)
 
 **Black Friday brought 6× more payment attempts, yet payment success fell to 32%. About 70% of failed payments were form errors, not bank declines, and mobile users hit the card number error 3.5× more often than desktop users.**
 
